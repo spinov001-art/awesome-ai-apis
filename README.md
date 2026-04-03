@@ -48,7 +48,7 @@ Curated list of free and freemium AI APIs. LLMs, image generation, speech, embed
 
 ## Tutorial
 
-📖 [11 Free AI APIs You Can Use Without Paying OpenAI](https://dev.to/0012303/11-free-ai-apis-you-can-use-without-paying-openai-1l2k)
+📖 [11 Free AI APIs You Can Use Without Paying OpenAI](https://github.com/spinov001-art/awesome-ai-apis)
 
 ## Contributing
 
