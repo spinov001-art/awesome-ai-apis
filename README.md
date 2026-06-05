@@ -12,6 +12,7 @@ Curated list of free and freemium AI APIs. LLMs, image generation, speech, embed
 | [Hugging Face](https://huggingface.co/inference-api) | 30K chars/mo | 200K+ models |
 | [Cloudflare AI](https://ai.cloudflare.com/) | 10K neurons/day | Llama, Whisper |
 | [OpenRouter](https://openrouter.ai/) | Some free models | 100+ models |
+| [CoderPlan](https://coderplan.ai/) | Sign-up bonus credits | Claude, GPT, Gemini, DeepSeek |
 | [Together AI](https://www.together.ai/) | $5 free credit | Open-source models |
 | [Ollama](https://ollama.com/) | Unlimited (local) | Llama, Mistral, Phi |
 
